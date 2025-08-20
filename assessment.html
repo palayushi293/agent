@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assessment</title>
+</head>
+<body>
+<h1>Skills Extracted:</h1>
+<ul>
+    {% for skill in skills %}
+        <li>{{ skill }}</li>
+    {% endfor %}
+</ul>
+
+<h1>Technical Assessment</h1>
+<form method="post" action="/submit_assessment">
+    {% for q in questions %}
+        <p><b>Question {{ loop.index }}: {{ q.q }}</b></p>
+        {% for opt in q.options %}
+            <input type="radio" name="q_{{ loop.index }}" value="{{ opt }}"> {{ opt }}<br>
+        {% endfor %}
+    {% endfor %}
+    <br>
+    <button type="submit">Submit Technical Answers</button>
+</form>
+</body>
+</html>

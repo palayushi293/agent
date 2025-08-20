@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assessment Results</title>
+</head>
+<body>
+<h1>Selected Answers</h1>
+{% for q, ans in user_answers.items() %}
+    <p>{{ q }}: {{ ans }}</p>
+{% endfor %}
+</body>
+</html>
