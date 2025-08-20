@@ -11,3 +11,5 @@ Technical Assessment: Presents multiple-choice questions after extracting skills
 Behavioral/Oral Assessment: Candidates can record audio answers to behavioral questions.
 
 Text-to-Speech (TTS): Questions can be read aloud using pyttsx3
+
+make a folder templates in which all html are placed
